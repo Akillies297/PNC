@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peak Nova Construction | Built to Last. Maintained to Outlast.</title>
+<meta name="description" content="Denver-based general contractor and specialty exterior company. We help building owners extend the life of their structures through smart maintenance, timely repairs, and strategic replacements.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+/* ── HERO ── */
+.hero {
+  min-height: 92vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80');
+  background-size: cover;
+  background-position: center 40%;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(18,43,82,.92) 0%,
+    rgba(27,63,114,.80) 45%,
+    rgba(18,43,82,.55) 100%
+  );
+}
+.hero-content {
+  position: relative; z-index: 1;
+  padding: 0 80px;
+  max-width: 900px;
+}
+.hero-eyebrow {
+  font-size: 12px; font-weight: 700; color: var(--gold);
+  letter-spacing: .22em; text-transform: uppercase;
+  margin-bottom: 20px; display: block;
+}
+.hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 72px; font-weight: 800;
+  color: var(--white); line-height: 1.0;
+  letter-spacing: .01em; margin-bottom: 32px;
+}
+.hero h1 em { color: var(--gold-light); font-style: normal; }
+.hero-statements { margin-bottom: 44px; }
+.hero-statements p {
+  font-size: 19px; color: rgba(255,255,255,.85);
+  line-height: 1.75; max-width: 680px;
+  border-left: 3px solid var(--gold);
+  padding-left: 20px; margin-bottom: 16px;
+}
+.hero-statements p:last-child { margin-bottom: 0; }
+.hero-cta { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero-scroll {
+  position: absolute; bottom: 32px; left: 50%;
+  transform: translateX(-50%); z-index: 2;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,.5); font-size: 11px; letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.hero-scroll-line {
+  width: 1px; height: 40px;
+  background: linear-gradient(to bottom, rgba(255,255,255,.5), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+@keyframes scrollPulse { 0%,100%{opacity:.4} 50%{opacity:1} }
+
+@media (max-width: 768px) {
+  .hero { min-height: 100vh; }
+  .hero-content { padding: 80px 24px; }
+  .hero h1 { font-size: 48px; }
+  .hero-statements p { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+
+<div id="nav-slot"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Peak Nova Construction &nbsp;·&nbsp; General Contracting + Specialty Exterior</span>
+    <h1>Built to Last.<br><em>Maintained to Outlast.</em></h1>
+    <div class="hero-statements">
+      <p>A properly maintained building should outlast its warranty — by years, not months. Too many owners are pushed toward costly replacements before a repair or recovery was ever truly explored.</p>
+      <p>We don't lead with estimates. We lead with honest assessments, long-term maintenance plans, and the conviction that the right repair at the right time is almost always the smarter investment.</p>
+    </div>
+    <div class="hero-cta">
+      <a href="/maintenance.html" class="btn-primary">Explore Maintenance Plans</a>
+      <a href="/contact.html" class="btn-white">Talk to Our Team →</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</div>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-item">
+    <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="trust-item-text"><div class="t1">Repair First Philosophy</div><div class="t2">Replacement only when necessary</div></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke-linecap="round"/></svg></div>
+    <div class="trust-item-text"><div class="t1">Licensed & Insured</div><div class="t2">Certified partnerships in all service states</div></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-linecap="round"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" stroke-linecap="round"/></svg></div>
+    <div class="trust-item-text"><div class="t1">Multi-State Reach</div><div class="t2">Denver HQ · Serving connected states</div></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4" stroke-linecap="round"/></svg></div>
+    <div class="trust-item-text"><div class="t1">Commercial & Residential</div><div class="t2">All building types, any scope</div></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke-linecap="round"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke-linecap="round"/></svg></div>
+    <div class="trust-item-text"><div class="t1">Relationship-Driven</div><div class="t2">Long-term partners, not one-time vendors</div></div>
+  </div>
+</div>
+
+<!-- PHILOSOPHY -->
+<div class="philosophy-band">
+  <div class="section-label gold">Our Approach</div>
+  <h2 class="section-title light" style="font-size:48px;max-width:800px;">We Help Owners <em>Outlast Their Warranties</em></h2>
+  <div class="divider"></div>
+  <p class="section-intro light" style="max-width:760px;">The construction industry profits from urgency and fear. We built Peak Nova on a different premise: that a well-informed building owner, given the right maintenance plan and honest assessments, can dramatically extend the life of every system in their building — and replace things on their own timeline, not a contractor's sales cycle.</p>
+  <div class="philosophy-grid">
+    <div class="philosophy-card">
+      <div class="icon">🔍</div>
+      <h3>Assess First, Always</h3>
+      <p>Every engagement starts with an honest evaluation of what you actually have. We document conditions, identify risks, and give you a clear picture — before anyone talks about price.</p>
+    </div>
+    <div class="philosophy-card">
+      <div class="icon">🔧</div>
+      <h3>Repair What Can Be Repaired</h3>
+      <p>A failing seam, a compromised flashing, a section of rot — these are repair problems, not replacement problems. We fix what's fixable and only recommend replacement when the math truly demands it.</p>
+    </div>
+    <div class="philosophy-card">
+      <div class="icon">📋</div>
+      <h3>Plan for What's Coming</h3>
+      <p>We build 3–5 year maintenance and capital planning roadmaps for our clients so that when a major replacement does come, it's budgeted, scheduled, and on your terms — not triggered by an emergency.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICE PILLARS -->
+<section class="section-wrap">
+  <div class="section-label">What We Build & Maintain</div>
+  <h2 class="section-title">Four Divisions. <em>One Standard.</em></h2>
+  <div class="divider"></div>
+  <p class="section-intro">From structural framing to finish millwork, flat roofing to metal panel siding — Peak Nova brings the same repair-first philosophy and field-level craftsmanship to every scope of work.</p>
+  <div class="pillars-grid">
+    <div class="pillar-card">
+      <div class="pillar-img">
+        <img src="https://sftinteriors.com/wp-content/uploads/2021/03/rough-carpentry.jpg" alt="Rough Carpentry" onerror="this.parentElement.style.background='linear-gradient(135deg,#1B3F72,#2563AB)'">
+      </div>
+      <div class="pillar-content">
+        <div class="tag">Division 01</div>
+        <h3>Rough Carpentry</h3>
+        <p>Structural framing, sheathing, blocking & decking</p>
+      </div>
+      <a href="/services/rough-carpentry.html" style="position:absolute;inset:0;z-index:2;"></a>
+    </div>
+    <div class="pillar-card">
+      <div class="pillar-img">
+        <img src="https://innovationscarpentry.com/wp-content/uploads/interior-trim-work.jpg" alt="Finish Work" onerror="this.parentElement.style.background='linear-gradient(135deg,#2c3340,#1B3F72)'">
+      </div>
+      <div class="pillar-content">
+        <div class="tag">Division 02</div>
+        <h3>Finish Work</h3>
+        <p>Trim, millwork, doors, windows & casing</p>
+      </div>
+      <a href="/services/finish-work.html" style="position:absolute;inset:0;z-index:2;"></a>
+    </div>
+    <div class="pillar-card">
+      <div class="pillar-img">
+        <img src="https://coxroofing.com/wp-content/uploads/commercial-flat-roofing.jpg" alt="Roofing" onerror="this.parentElement.style.background='linear-gradient(135deg,#122b52,#1B3F72)'">
+      </div>
+      <div class="pillar-content">
+        <div class="tag">Division 03 — Exterior</div>
+        <h3>Roofing</h3>
+        <p>Flat systems, steep-slope & coating restoration</p>
+      </div>
+      <a href="/services/roofing.html" style="position:absolute;inset:0;z-index:2;"></a>
+    </div>
+    <div class="pillar-card">
+      <div class="pillar-img">
+        <img src="https://metalpanelsinc.com/wp-content/uploads/metal-panel-siding-commercial.jpg" alt="Siding" onerror="this.parentElement.style.background='linear-gradient(135deg,#1e3a6a,#2d5f94)'">
+      </div>
+      <div class="pillar-content">
+        <div class="tag">Division 04 — Exterior</div>
+        <h3>Siding</h3>
+        <p>Metal panel, wood & concrete panel systems</p>
+      </div>
+      <a href="/services/siding.html" style="position:absolute;inset:0;z-index:2;"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ROOFING SECTION -->
+<section class="section-wrap bg-off">
+  <div class="section-label">Exterior Work — Roofing</div>
+  <h2 class="section-title">Flat & Steep-Slope <em>Roofing Systems</em></h2>
+  <div class="divider"></div>
+  <p class="section-intro">Commercial or residential, flat or pitched — we assess, maintain, restore, and when truly necessary, replace. Our roofing work is led by the same principle as everything else we do: extend first, replace last.</p>
+  <div class="type-grid" style="margin-top:44px;">
+    <div class="type-card">
+      <div class="type-icon"><svg viewBox="0 0 24 24"><rect x="2" y="10" width="20" height="10" rx="2"/><path d="M2 10h20" stroke-linecap="round"/></svg></div>
+      <h4>Flat Roofing Systems</h4>
+      <p>TPO, EPDM, modified bitumen, and built-up roofing. We assess ponding, seam integrity, and membrane condition before recommending any course of action. Coating and restoration explored before tear-off.</p>
+    </div>
+    <div class="type-card">
+      <div class="type-icon"><svg viewBox="0 0 24 24"><polyline points="2,18 12,6 22,18"/><line x1="2" y1="18" x2="22" y2="18"/></svg></div>
+      <h4>Steep-Slope Roofing</h4>
+      <p>Asphalt shingle, metal standing seam, and tile systems on residential and commercial steep-slope applications. Inspection and targeted repair before full replacement is always our starting point.</p>
+    </div>
+    <div class="type-card">
+      <div class="type-icon"><svg viewBox="0 0 24 24"><path d="M3 17l4-8 4 5 3-3 4 6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h4>Coating & Restoration</h4>
+      <p>Silicone, acrylic, and polyurethane coating systems that add 10–20 years of life to an existing membrane at a fraction of replacement cost. Our preferred first option on aging flat roofs.</p>
+    </div>
+  </div>
+  <div style="margin-top:36px;">
+    <a href="/services/roofing.html" class="btn-outline-navy">Full Roofing Services →</a>
+  </div>
+</section>
+
+<!-- SIDING SECTION -->
+<section class="section-wrap">
+  <div class="two-col">
+    <div class="content-img">
+      <img src="https://metalpanelsinc.com/wp-content/uploads/metal-panel-siding-commercial.jpg" alt="Metal panel siding commercial building" onerror="this.style.background='#1B3F72';this.style.minHeight='420px'">
+    </div>
+    <div>
+      <div class="section-label">Exterior Work — Siding</div>
+      <h2 class="section-title">Siding Systems That <em>Protect & Perform</em></h2>
+      <div class="divider"></div>
+      <p style="font-size:16px;color:var(--text-light);line-height:1.78;margin-bottom:20px;">Your building envelope is your first line of defense. We install, repair, and maintain all major siding systems — and we approach every failing panel, failed caulk joint, or water-intruded cavity as a repair opportunity before recommending full replacement.</p>
+      <div class="type-grid" style="grid-template-columns:1fr 1fr;margin-top:0;gap:16px;">
+        <div class="type-card" style="padding:20px;">
+          <h4 style="font-size:17px;">Metal Panel Systems</h4>
+          <p style="font-size:13px;">Concealed and exposed fastener metal panel, ACM, and corrugated systems for commercial and industrial applications.</p>
+        </div>
+        <div class="type-card" style="padding:20px;">
+          <h4 style="font-size:17px;">Wood Siding</h4>
+          <p style="font-size:13px;">Lap, shiplap, board & batten, and engineered wood products. Repair and selective replacement before full re-siding.</p>
+        </div>
+        <div class="type-card" style="padding:20px;">
+          <h4 style="font-size:17px;">Concrete Panel</h4>
+          <p style="font-size:13px;">Fiber cement and precast concrete panel systems. Durable, low-maintenance cladding for commercial and multifamily applications.</p>
+        </div>
+        <div class="type-card" style="padding:20px;">
+          <h4 style="font-size:17px;">Repairs & Maintenance</h4>
+          <p style="font-size:13px;">Caulking, panel replacement, water infiltration remediation, and ongoing maintenance programs for all siding types.</p>
+        </div>
+      </div>
+      <div style="margin-top:28px;">
+        <a href="/services/siding.html" class="btn-primary">Full Siding Services →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAINTENANCE PLANS -->
+<div class="maintenance-band">
+  <div class="maintenance-grid">
+    <div>
+      <div class="section-label gold">Long-Term Partnership</div>
+      <h2 class="section-title light">Preventative Maintenance <em>Plans</em></h2>
+      <div class="divider"></div>
+      <p class="section-intro light" style="margin-bottom:28px;">Most building owners don't have a maintenance plan — they have a series of expensive surprises. We change that with structured annual agreements that keep your building documented, inspected, and ahead of failure.</p>
+      <p style="font-size:15px;color:rgba(255,255,255,.65);line-height:1.75;margin-bottom:32px;">Commercial first, residential available. Plans are tailored to your building type, age, and systems — not templated packages.</p>
+      <a href="/maintenance.html" class="btn-primary">View Maintenance Plans →</a>
+    </div>
+    <div class="plan-cards">
+      <div class="plan-card">
+        <div class="plan-card-num">01</div>
+        <div>
+          <h4>Annual Roof & Envelope Inspection</h4>
+          <p>Documented condition reports on every major building system — roof, siding, flashings, penetrations, and drainage. You always know what you have.</p>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-card-num">02</div>
+        <div>
+          <h4>Proactive Repair Scheduling</h4>
+          <p>Small issues caught early cost a fraction of emergency repairs. We prioritize and schedule work before failures occur so you're never reacting.</p>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-card-num">03</div>
+        <div>
+          <h4>Capital Planning Roadmap</h4>
+          <p>3–5 year outlook on projected maintenance costs and major replacements. Budget on your timeline, not ours. No pressure, no manufactured urgency.</p>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-card-num">04</div>
+        <div>
+          <h4>Priority Response</h4>
+          <p>Maintenance plan clients receive priority scheduling for repairs and emergency response. You're a partner, not a work order.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="section-wrap" id="contact">
+  <div class="section-label">Start the Conversation</div>
+  <h2 class="section-title">No Pressure. <em>Just an Honest Assessment.</em></h2>
+  <div class="divider"></div>
+  <p class="section-intro">We don't show up with a sales pitch. We show up with questions, a notepad, and the experience to tell you exactly what your building needs — and what it doesn't.</p>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Reach Peak Nova Construction</h3>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"/></svg></div>
+        <div class="contact-item-text"><div class="label">Call or Text</div><a href="tel:7203550800">(720) 355-0800</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round"/><polyline points="22,6 12,13 2,6" stroke-linecap="round"/></svg></div>
+        <div class="contact-item-text"><div class="label">Email</div><a href="mailto:info@peaknovaconstruction.com">info@peaknovaconstruction.com</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke-linecap="round"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="contact-item-text"><div class="label">Headquarters</div><p>Denver, CO — Serving Connected States</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10" stroke-linecap="round"/><polyline points="12 6 12 12 16 14" stroke-linecap="round"/></svg></div>
+        <div class="contact-item-text"><div class="label">Hours</div><p>Mon–Sat &nbsp;|&nbsp; 7am – 6pm</p></div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Request a Consultation</h3>
+      <p>Tell us about your building — we'll come take a look with no sales pressure and no obligation.</p>
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input type="text" placeholder="John"></div>
+        <div class="form-group"><label>Last Name</label><input type="text" placeholder="Smith"></div>
+      </div>
+      <div class="form-group"><label>Company / Organization</label><input type="text" placeholder="ABC Properties LLC"></div>
+      <div class="form-group"><label>Phone</label><input type="tel" placeholder="(000) 000-0000"></div>
+      <div class="form-group"><label>Email</label><input type="email" placeholder="john@company.com"></div>
+      <div class="form-group"><label>State / Location</label><input type="text" placeholder="e.g. Denver, CO"></div>
+      <div class="form-group">
+        <label>What Can We Help With?</label>
+        <select>
+          <option value="">Select a division...</option>
+          <option>Rough Carpentry</option>
+          <option>Finish Work</option>
+          <option>Roofing — Flat Systems</option>
+          <option>Roofing — Steep Slope</option>
+          <option>Roof Coating / Restoration</option>
+          <option>Siding — Metal Panel</option>
+          <option>Siding — Wood</option>
+          <option>Siding — Concrete Panel</option>
+          <option>Preventative Maintenance Plan</option>
+          <option>Not Sure — Need an Assessment</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Tell Us About Your Building</label><textarea rows="3" placeholder="Building type, approximate size, what you're seeing or concerned about..."></textarea></div>
+      <button class="btn-submit" onclick="handleQuoteForm('homeContactSuccess')">Request a Consultation →</button>
+      <div class="success-msg" id="homeContactSuccess">✓ Got it — we'll be in touch within one business day.</div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-slot"></div>
+<script src="/js/components.js"></script>
+</body>
+</html>

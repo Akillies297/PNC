@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commercial Roof Coating | Peak Nova Construction | Denver, CO</title>
+<meta name="description" content="High-performance commercial roof coating systems — silicone, acrylic, and polyurethane. Denver-based, serving CO, WY, NM, UT, AZ and surrounding states.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .sticky-form { position: sticky; top: 90px; }
+  .benefit-list { list-style: none; margin: 20px 0; }
+  .benefit-list li { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 14px; font-size: 15px; color: var(--text-light); line-height: 1.6; }
+  .benefit-list li::before { content: '✓'; font-weight: 800; color: var(--gold); font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+  .coating-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
+  .coating-card { background: var(--off-white); border-radius: 8px; padding: 24px; border-top: 4px solid var(--navy-mid); }
+  .coating-card h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 800; color: var(--navy); margin-bottom: 8px; letter-spacing: .03em; }
+  .coating-card p { font-size: 14px; color: var(--text-light); line-height: 1.65; }
+  .process-steps { margin-top: 40px; }
+  .step { display: flex; gap: 20px; margin-bottom: 28px; align-items: flex-start; }
+  .step-num { width: 40px; height: 40px; background: var(--navy); color: var(--gold); font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 800; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-content h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+  .step-content p { font-size: 14px; color: var(--text-light); line-height: 1.65; }
+  @media (max-width: 900px) { .two-col, .coating-types { grid-template-columns: 1fr; } .sticky-form { position: static; } }
+</style>
+</head>
+<body>
+<div id="nav-slot"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-content">
+    <p class="breadcrumb"><a href="/index.html">Home</a> › <a href="#">Roofing Services</a> › Roof Coating</p>
+    <h1>Commercial <em>Roof Coating</em></h1>
+    <p>Extend the life of your existing roof by 10–20 years with a professionally applied coating system. Energy-efficient, seamless, and backed by manufacturer warranties.</p>
+    <a href="/contact.html" class="btn-primary">Get a Free Coating Quote →</a>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<section class="section-wrap">
+  <div class="two-col">
+    <div>
+      <div class="section-label">Why Coat Your Roof</div>
+      <h2 class="section-title">The Smart Alternative to <em>Full Replacement</em></h2>
+      <div class="divider"></div>
+      <p style="font-size:16px;color:var(--text-light);line-height:1.75;margin-bottom:16px;">A commercial roof coating is one of the most cost-effective investments a property owner or facility manager can make. Applied directly over your existing roof membrane, a coating system seals seams, reflects UV radiation, and provides a fully adhered waterproof barrier — without the cost and disruption of a full tear-off.</p>
+      <p style="font-size:16px;color:var(--text-light);line-height:1.75;">At Peak Nova Construction, we assess your existing roof system and recommend the right coating chemistry for your building type, climate exposure, and budget. We've applied coating systems on flat, low-slope, and metal roofs across Colorado and the Mountain West.</p>
+      <ul class="benefit-list" style="margin-top:24px;">
+        <li>Extends roof life by 10–20 years at a fraction of replacement cost</li>
+        <li>Reduces cooling costs up to 30% with reflective surfaces</li>
+        <li>Seamless application eliminates leak points at seams and fasteners</li>
+        <li>Qualifies for Energy Star and potential tax incentives</li>
+        <li>Applied over existing membrane — no tear-off, no landfill waste</li>
+        <li>Manufacturer-backed warranties up to 20 years</li>
+      </ul>
+    </div>
+
+    <!-- STICKY QUOTE FORM -->
+    <div class="sticky-form">
+      <div class="contact-form-card" style="border-top:4px solid var(--navy-mid);">
+        <h3>Request a Coating Quote</h3>
+        <p>We'll assess your roof and recommend the right system for your building.</p>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="John"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Smith"></div>
+        </div>
+        <div class="form-group"><label>Phone</label><input type="tel" placeholder="(000) 000-0000"></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="john@company.com"></div>
+        <div class="form-group"><label>Building Type</label>
+          <select>
+            <option value="">Select...</option>
+            <option>Warehouse / Industrial</option>
+            <option>Office Building</option>
+            <option>Retail / Strip Mall</option>
+            <option>Multi-Family</option>
+            <option>School / Municipal</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Approximate Roof Size</label><input type="text" placeholder="e.g. 20,000 sq ft"></div>
+        <button class="btn-submit" onclick="handleQuoteForm('coatingSuccess')">Get My Free Quote →</button>
+        <div class="success-msg" id="coatingSuccess">✓ Request received! We'll be in touch within one business day.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COATING TYPES -->
+<section class="section-wrap bg-off">
+  <div class="section-label">Coating Systems</div>
+  <h2 class="section-title">Choosing the Right <em>Coating Chemistry</em></h2>
+  <div class="divider"></div>
+  <p class="section-intro">Not all coatings are created equal. We match the right system to your roof membrane, slope, and climate exposure.</p>
+  <div class="coating-types">
+    <div class="coating-card">
+      <h4>Silicone Coating</h4>
+      <p>Best for ponding water situations. Silicone remains flexible and waterproof even when submerged. Excellent UV resistance, ideal for Colorado's high-altitude sun exposure. No re-coating required.</p>
+    </div>
+    <div class="coating-card">
+      <h4>Acrylic Coating</h4>
+      <p>The most cost-effective option for low-slope roofs in dry climates. High reflectivity, excellent adhesion, and easy re-coating. Best where ponding water is not a concern.</p>
+    </div>
+    <div class="coating-card">
+      <h4>Polyurethane Coating</h4>
+      <p>The most durable option for high-traffic roofs and areas subject to impact or foot traffic. Available in aromatic (base coat) and aliphatic (UV-stable topcoat) formulations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section-wrap">
+  <div class="section-label">Our Process</div>
+  <h2 class="section-title">How We <em>Get It Done</em></h2>
+  <div class="divider"></div>
+  <div class="process-steps">
+    <div class="step"><div class="step-num">1</div><div class="step-content"><h4>Roof Assessment & Core Testing</h4><p>We inspect the entire membrane surface, check for moisture intrusion with core cuts, and document all deficiencies before recommending a coating system.</p></div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-content"><h4>Surface Preparation</h4><p>High-pressure washing, degreasing, primer application, and repair of all seams, fasteners, and penetrations before any coating is applied.</p></div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-content"><h4>Base Coat Application</h4><p>Applied to spec thickness using airless spray equipment. We monitor mil thickness at every stage to ensure manufacturer warranty requirements are met.</p></div></div>
+    <div class="step"><div class="step-num">4</div><div class="step-content"><h4>Topcoat & Finish</h4><p>Final topcoat applied for UV protection and finish color. All edges, drains, and penetrations detail-coated by hand for complete coverage.</p></div></div>
+    <div class="step"><div class="step-num">5</div><div class="step-content"><h4>Inspection & Warranty Documentation</h4><p>We walk the finished roof with you, provide all warranty paperwork, and submit to the manufacturer for registration.</p></div></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div><h2>Ready to Extend Your Roof's Life?</h2><p>Get a free assessment and coating recommendation from our team.</p></div>
+  <a href="/contact.html" class="btn-primary">Schedule a Free Roof Assessment →</a>
+</div>
+
+<div id="footer-slot"></div>
+<script src="/js/components.js"></script>
+</body>
+</html>
